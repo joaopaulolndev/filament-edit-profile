@@ -23,7 +23,7 @@ The Filament library is a user-friendly tool that simplifies profile editing, of
 -   **Browser Sessions** Manage and log out your active sessions on other browsers and devices.
 -   **Custom Fields:** Add custom fields to the form.
 -   **Custom Components:** Add custom component to the page.
--   **Support**: [Laravel 11](https://laravel.com) and [Filament 5.x](https://filamentphp.com)
+-   **Support**: [Laravel 12.4.1+ and 13](https://laravel.com), PHP 8.3+, and [Filament 5.x](https://filamentphp.com)
 
 ## Compatibility
 
